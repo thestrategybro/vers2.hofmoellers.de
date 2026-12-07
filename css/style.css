@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --color-wald: #2C4A34;
+  --color-ziegel: #7B3426;
+  --color-kreide: #F7F3EC;
+  --color-sand: #EAE1D3;
+  --color-blatt: #DCE5DC;
+  --color-tinte: #1E241F;
+}
+
+body {
+  background-color: var(--color-kreide);
+  color: var(--color-tinte);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.hero-photo-fade {
+  -webkit-mask-image: linear-gradient(to right, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.45) 38%, rgba(0, 0, 0, 1) 100%);
+  mask-image: linear-gradient(to right, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.45) 38%, rgba(0, 0, 0, 1) 100%);
+}
